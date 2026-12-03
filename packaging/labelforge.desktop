@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=LabelForge
+Comment=Design and print labels
+Exec=env QT_QPA_PLATFORM=wayland labelforge
+Icon=labelforge
+Terminal=false
+Categories=Graphics;
